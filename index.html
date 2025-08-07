@@ -1,0 +1,93 @@
+<DOCTYPE html>
+    <html lang="fr-FR">
+        <head>
+            <meta charset="utf-8">
+            <title>hotspot-WIFI ZONE SONANYON </title>
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <!--<link rel="stylesheet" href="style/style.css">-->
+            <style>
+                article{
+                    height: 75%;
+                    background-image: url("wifi_bg.jpg");
+                    
+                    background-repeat: no-repeat;
+                    background-position: center;
+
+                }
+                footer{
+                    height: 25%;
+                    margin-bottom: 0px;
+                    text-align: center;
+                    background-color: #373434;
+                    color: white;
+                    line-height: 40px;
+                }
+                
+                .welcome{
+                    text-align: center;
+                }
+                .welcome h1{
+                    word-spacing: 12px;
+                    font-weight: 60px;
+                }
+                .welcome p{
+                    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                
+                }
+                .login{
+                    
+                    display: flex;
+                    justify-content: center;
+                    
+                    margin-top: 100px;
+                    text-align: center;
+                    
+                }
+                fieldset{
+                    background-color: #6963637a;
+                    border-radius: 15px;
+                }
+                footer a{
+                    text-decoration: none;
+                    color: white;
+                }
+                legend {
+                    color: rgb(2, 136, 2);
+                    font-weight: bold;
+                    font-size: 57px;
+                }
+            </style>
+        </head>
+        <body>
+            <article>
+                <div class="welcome">
+                    <h1> WIFI ZONE SONANYON </h1>
+                    <p>Soyez connecter!!!</p>
+                </div>
+                <div class="login">
+                    <fieldset>
+                        <legend color= #CAAACA >Login and enjoy!</legend>
+                        <form method="post" action="php/zone.php">
+                        <label for="surname">Entrez votre identifiant</label><br>
+                        <input type="text" id="surname" name="surname" required><br>
+
+                        <label for="password">Mot de passe</label><br>
+                        <input type="text" id="password" name="password" required>
+
+                        <br>
+                        <br>
+                        <input type="submit" value="Se connecter">
+                        </form>
+                    </fieldset>
+                </div>
+            </article>
+            
+            
+            <footer>
+                <br>
+                <p>&copy; Copyright 2025 by SONANYON. Toutes reproductions Interdites</p>
+                <p>Contactez-nous au <a href="tel:+2290194853019">+2290194853019</a> </p>
+            </footer>
+        </body>
+    </html>
+</DOCTYPE>
